@@ -1,0 +1,3 @@
+---
+resource_types:
+  repo_urls: https://gitee.com/QTDesign/atmega328-16mhz-ac-phase-control
