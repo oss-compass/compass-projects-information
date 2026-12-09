@@ -1,0 +1,3 @@
+---
+resource_types:
+  repo_urls: https://gitee.com/Aladdin-Wang/sdk-bsp-stm32h750-realthread-artpi
