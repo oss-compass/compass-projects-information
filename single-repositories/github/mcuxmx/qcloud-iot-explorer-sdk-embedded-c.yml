@@ -1,0 +1,3 @@
+---
+resource_types:
+  repo_urls: https://gitee.com/mcuxmx/qcloud-iot-explorer-sdk-embedded-c
