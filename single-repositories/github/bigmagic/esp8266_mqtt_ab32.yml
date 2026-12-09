@@ -1,0 +1,3 @@
+---
+resource_types:
+  repo_urls: https://gitee.com/bigmagic/esp8266_mqtt_ab32
