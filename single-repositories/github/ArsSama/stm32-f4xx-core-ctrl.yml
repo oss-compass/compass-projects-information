@@ -1,0 +1,3 @@
+---
+resource_types:
+  repo_urls: https://gitee.com/ArsSama/stm32-f4xx-core-ctrl
