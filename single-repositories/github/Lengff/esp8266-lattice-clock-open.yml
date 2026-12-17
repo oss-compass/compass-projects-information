@@ -1,0 +1,3 @@
+---
+resource_types:
+  repo_urls: https://gitee.com/Lengff/esp8266-lattice-clock-open
