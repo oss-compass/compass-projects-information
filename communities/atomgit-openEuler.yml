@@ -1,0 +1,12 @@
+---
+community_name: atomgit-openEuler
+community_org_url: https://atomgit.com/openeuler
+community_logo_url: https://atomgit.com/openeuler.png
+resource_types:
+  software-artifact-repositories:
+    repo_urls:
+    - https://atomgit.com/openeuler/agent-insight
+    - https://atomgit.com/openeuler/agentic-engineering-team
+    - https://atomgit.com/openeuler/kernel
+  governance-repositories:
+    repo_urls: []
